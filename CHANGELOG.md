@@ -1,3 +1,13 @@
+## 0.0.2 (2026-12-09)
+
+### Bug Fixes
+
+-  Disable generation of root resources ([75bb4](https://github.com/Forsakringskassan/rimfrost-framework-regel-kommuniceringsutfall-openapi/commit/75bb4b7ea731f35) Lars Persson)  
+-  **deps**  update jackson monorepo ([015c3](https://github.com/Forsakringskassan/rimfrost-framework-regel-kommuniceringsutfall-openapi/commit/015c3dff310a55f) renovate[bot])  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([dddf7](https://github.com/Forsakringskassan/rimfrost-framework-regel-kommuniceringsutfall-openapi/commit/dddf7f6712d2f5c) renovate[bot])  
 # rimfrost-framework-regel-kommuniceringsutfall-openapi changelog
 
 Changelog of rimfrost-framework-regel-kommuniceringsutfall-openapi.
